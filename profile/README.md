@@ -3,7 +3,7 @@
 
 **Implementing socio-ecological models into the European Digital Twin Ocean to support marine management and policy development.**
 
-[Project Website](https://www.surimi-project.eu/) | [GitHub Repositories](https://github.com/orgs/SURIMI-Project/repositories) | [Project Wiki](https://github.com/SURIMI-Project/SURIMI-project/wiki)
+[Project Website](https://www.surimi-project.eu/) | [GitHub Repositories](https://github.com/orgs/SURIMI-Project/repositories) | [~~Project Wiki~~](https://github.com/SURIMI-Project/SURIMI-project/wiki)
 
 ## About SURIMI
 
