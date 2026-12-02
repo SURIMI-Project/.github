@@ -55,8 +55,6 @@ This GitHub organisation hosts the software developed within SURIMI, including i
 
 Documentation, installation instructions, and usage examples are maintained in the individual repositories.
 
-The [SURIMI project repository](https://github.com/SURIMI-Project/SURIMI-project) provides access to project-wide issues and the [project Wiki](https://github.com/SURIMI-Project/SURIMI-project/wiki).
-
 For information about the research project, partners, and results, visit the [official SURIMI website](https://www.surimi-project.eu/).
 
 ## Funding
